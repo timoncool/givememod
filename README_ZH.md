@@ -146,11 +146,14 @@ mod 需要 Claude Code 2.1.287+（桌面版 Code 标签页 2.1.286+）。插件�
 
 我开发开源软件并从事 AI 研究。我做的大部分东西都免费向所有人开放。你的捐助让我可以继续创作，而不必为下一顿饭发愁 =)
 
-**[所有捐助方式](https://github.com/timoncool/ACE-Step-Studio/blob/master/DONATE.md)** | **[dalink.to/nerual_dreming](https://dalink.to/nerual_dreming)** | **[boosty.to/neuro_art](https://boosty.to/neuro_art)**
-
-- **BTC:** `1E7dHL22RpyhJGVpcvKdbyZgksSYkYeEBC`
-- **ETH (ERC20):** `0xb5db65adf478983186d4897ba92fe2c25c594a0c`
-- **USDT (TRC20):** `TQST9Lp2TjK6FiVkn4fwfGUee7NmkxEE7C`
+<!-- donate:start -->
+<p>
+<a href="https://app.lava.top/timoncool"><img src=".github/donate/zh-lava-button-2f0873f1.svg" alt="任何国家，包括中国. 一次性捐助 · 每月支持. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/zh-boosty-button-66348464.svg" alt="来自俄罗斯、白俄罗斯和独联体. 每月订阅. Visa / Mastercard，任何国家（美元、欧元）· 俄罗斯银行卡（Mir）· SBP · SberPay" width="370"></a>
+</p>
+<p>
+<a href="DONATE.zh.md"><b>全部支持方式及说明</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">网站版</a>
+</p>
+<!-- donate:end -->
 
 ## Star History
 
